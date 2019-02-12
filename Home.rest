@@ -31,7 +31,9 @@ Intallation
 Pypi - Beta
 ============
 Use this if you really need to.
+
 ``pip install LazySource``
+
 ============
 Information
 ============
