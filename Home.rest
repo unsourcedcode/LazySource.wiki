@@ -28,9 +28,10 @@ Intallation
 ``python LazySource.py``
 
 ============
-Pypi - Soon
+Pypi - Beta
 ============
-
+Use this if you really need to.
+``pip install LazySource``
 ============
 Information
 ============
