@@ -1,0 +1,39 @@
+how to use argument parser
+=====
+
+>>> root@Kali:~/LazySource# python LazySource.py -h
+usage: LazySource.py [-h] [-L] [-U]
+
+>>> optional arguments:
+  -h, --help            show this help message and exit
+  -L, --lastest_version
+                        show the lastest program version
+  -U, --update          update the pentesting tools
+
+how to use LazySource
+=====
+>>> root@Kali:~/LazySource# python LazySource.py
+
+
+>>>
+ ██╗      █████╗ ███████╗██╗   ██╗███████╗ ██████╗ ██╗   ██╗██████╗  ██████╗███████╗
+ ██║     ██╔══██╗╚══███╔╝╚██╗ ██╔╝██╔════╝██╔═══██╗██║   ██║██╔══██╗██╔════╝██╔════╝
+ ██║     ███████║  ███╔╝  ╚████╔╝ ███████╗██║   ██║██║   ██║██████╔╝██║     █████╗
+ ██║     ██╔══██║ ███╔╝    ╚██╔╝  ╚════██║██║   ██║██║   ██║██╔══██╗██║     ██╔══╝
+ ███████╗██║  ██║███████╗   ██║   ███████║╚██████╔╝╚██████╔╝██║  ██║╚██████╗███████╗
+ ╚══════╝╚═╝  ╚═╝╚══════╝   ╚═╝   ╚══════╝ ╚═════╝  ╚═════╝ ╚═╝  ╚═╝ ╚═════╝╚══════╝
+  Loaded 9 Tools
+  Version 1.4.4
+  Made By Vaxure
+<---------------------->
+ 1) Sqlmap
+ 2) JSql
+ 3) BBQSQL
+ 4) Nmap
+ 5) Uniscan
+ 6) Amap
+ 7) Sqlninja
+ 8) Sqlsus
+ 9) ShellNoob
+ 00) Update
+ LazySource >
