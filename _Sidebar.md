@@ -1,2 +1,1 @@
->Are hackers a threat? The degree of threat presented by any conduct, whether legal or illegal, depends on the actions and intent of the individual and the harm they cause.
-― Emmanuel Goldstein
+* [Changelogs](https://github.com/Vaxure1337/LazySource/wiki/Changelogs) - Version changelogs
