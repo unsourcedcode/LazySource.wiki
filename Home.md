@@ -24,6 +24,6 @@ LazySource is a pen-testing tool which update all your pen-testing tools. LazySo
 > sudo python LazySource.py
 
 # Pypi - Beta
-Use this if you really need to.
+Use this if you really need to. You will get the old version 1.4.0
 
 > pip install LazySource
