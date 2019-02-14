@@ -2,6 +2,8 @@
 # LazySource
 LazySource is a pen-testing tool which update all your pen-testing tools. LazySource is also made for beginners to help them to have access to the tools quicker.
 
+Download the lastest [releases here](https://github.com/Vaxure1337/LazySource/releases)
+
 # Intallation
 > sudo apt-get update
 
